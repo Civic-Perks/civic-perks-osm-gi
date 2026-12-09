@@ -1,6 +1,6 @@
-# GI — OpenStreetMap places and cities
+# Gibraltar — OpenStreetMap places and cities
 
-The named places and the cities of **GI** (GI), cut so
+The named places and the cities of **Gibraltar** (GI), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
