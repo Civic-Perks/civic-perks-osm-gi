@@ -7,7 +7,7 @@
  "at": "2026-12-09T21:18:28Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
- "attribution": "© OpenStreetMap contributors",
+ "attribution": "\u00a9 OpenStreetMap contributors",
  "count": 2584,
  "parts": [
   {
@@ -39,5 +39,5 @@
  "repository": "civic-perks-osm-gi",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 0
+ "cells": 21
 }
