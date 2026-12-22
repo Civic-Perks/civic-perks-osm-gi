@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "GI",
+  "name": "Gibraltar"
+ },
+ "at": "2026-12-22T04:06:13Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 126,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 126,
+   "bytes": 18173,
+   "south": 35.8769,
+   "north": 36.1606
+  }
+ ],
+ "bytes": 18173,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 38,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 38,
+    "bytes": 18696
+   }
+  ],
+  "bytes": 18696,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

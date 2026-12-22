@@ -4,21 +4,21 @@
   "iso": "GI",
   "name": "Gibraltar"
  },
- "at": "2026-12-09T21:18:28Z",
+ "at": "2026-12-22T04:06:13Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 2584,
+ "count": 2583,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 2584,
-   "bytes": 176882,
+   "count": 2583,
+   "bytes": 176825,
    "south": 35.8769,
    "north": 36.1671
   }
  ],
- "bytes": 176882,
+ "bytes": 176825,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -29,12 +29,21 @@
    {
     "file": "cities/part-0001.json",
     "count": 19,
-    "bytes": 1611,
+    "bytes": 1618,
     "south": 36.1123,
     "north": 36.1573
    }
   ],
-  "bytes": 1611
+  "bytes": 1618
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-22T04:06:13Z",
+  "count": 126,
+  "routes": 38,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-gi",
  "repositoryOf": 1,
